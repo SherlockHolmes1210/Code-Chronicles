@@ -289,7 +289,7 @@ const form=document.getElementById("enquiry"),v=id=>document.getElementById(id).
 function compose(){
   const t=`Hello Code Chronicles,\nName: ${v("name")}\nBusiness: ${v("biz")}\nService: ${v("service")}\n\n${v("msg")}`;
   document.getElementById("wa").href="https://wa.me/916238918036?text="+encodeURIComponent(t);
-  document.getElementById("mail").href="mailto:sayoojpersonal1210@gmail.com?subject="+encodeURIComponent("Enquiry: "+v("service"))+"&body="+encodeURIComponent(t);
+  document.getElementById("mail").href="mailto:codechronicles@yahoo.com?subject="+encodeURIComponent("Enquiry: "+v("service"))+"&body="+encodeURIComponent(t);
 }
 form.addEventListener("input",compose);form.addEventListener("submit",e=>e.preventDefault());compose();
 ["wa","mail"].forEach(id=>document.getElementById(id).addEventListener("click",e=>{compose();if(!form.reportValidity())e.preventDefault()}));
